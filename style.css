@@ -1,0 +1,147 @@
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    background-color: #eeeded;
+    padding: 20px;
+}
+
+.menu-container {
+    max-width: 950px; /* Screen accoridnig width */
+    margin: 0 auto;
+    background-color: #fff;
+    /* height: 100vh; */
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.336) ;
+}
+
+h1 {
+    font-size: 4rem;
+    margin-bottom: 30px;
+
+}
+
+/* use additional content  Line add... 2 properties uses...*/
+h1::after {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 2px;
+    background-color: rgb(59,59,59);
+    margin-top: 20px;
+
+}
+
+h1::before {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 2px;
+    background-color: rgb(59,59,59);
+    margin-bottom: 20px;
+
+}
+
+.menu-section {
+    display: flex; /* ROw */
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px; /* left side 20px */
+    flex-wrap: wrap;
+}
+
+.menu-item {
+    width: 45%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-align: left;
+
+}
+
+.menu-item img {
+    width: 38%;
+    height: 140px;
+    border-radius: 100%;
+    /* padding: 0%; */
+    border:2px dashed red;
+    object-fit: cover;
+}
+
+.menu-item h3{
+    font-size: 20px;
+    margin: 10px 0 5px;
+
+}
+
+.menu-item span{
+    color: rgb(202, 142, 30);
+    font-weight: 600;
+}
+ 
+.menu-item p{
+    font-size: 14px;
+    color: #646464;
+}
+
+.dessert-beverage{
+    display: flex;
+    justify-content: space-between; /* Equal space */
+    margin-top: 20px;
+    text-align: left;
+    padding: 0 20px;
+
+}
+
+.dessert-beverage div{
+    width: 45%;
+}
+
+.dessert-beverage div h4{
+    font-size: 20px;
+    color: rgb(43, 42, 42);
+}
+
+
+.dessert-beverage div ul{
+    list-style: none;
+    padding: 0;
+}
+
+.dessert-beverage div ul{
+    list-style: none;
+    padding: 0%;
+}
+.dessert-beverage div ul li{
+    display: flex;
+    justify-content: space-between;
+    margin: 5px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Media Querry */
+@media only screen and (max-width:640px) {
+    h1 {
+        font-size: 3rem;
+    }
+    .menu-item {
+        flex-direction: column;
+        margin-bottom: 30px;
+    }
+
+    .menu-item img{
+        width: 50%;
+        height: 200px;
+    }
+
+    .dessert-beverage{
+        flex-direction: column;
+    }
+
+    .dessert-beverage div{
+        width: 100%;
+    }
+}
